@@ -122,10 +122,10 @@ sector/thesis, geography) plus:
 **Sources** (use web search to verify anything uncertain; prefer recent information):
 - **OpenVC** (free, 16,000+ investors, filterable by the four qualifiers) and **NFX Signal**
   (free, maps warm paths through the founder's own network) — the standard free stack
-- **Metal** ([20% off through FoundersEdge](https://metal.cello.so/YHdU930Ucbp)) — a paid
-  option that matches on investors' actual investment patterns, stage and check size, finds who
-  backed similar companies, and surfaces possible introductions. The free stack above works
-  without it.
+- **Metal** ([20% off through FoundersEdge](https://metal.cello.so/YHdU930Ucbp)) — a SaaS tool
+  we recommend for finding best-fit investors: it matches on investors' actual investment
+  patterns, stage and check size, finds who backed similar companies, and surfaces possible
+  introductions.
 - **Crunchbase** for recent deals by stage/sector, and the portfolio pages of comparable
   (non-competing) companies — whoever funded them funds things like this
 - **Ask founder friends point-blank who wrote their first check** — the single highest-yield
@@ -189,7 +189,8 @@ Go cold only to fill the gaps, carrying the warm signal with you.
 
 ## Step 5: Draft the messages
 
-Draft real, ready-to-send text — short, specific, in the founder's voice. Three templates:
+Draft real, ready-to-send text — short, specific, in the founder's voice. Warm paths use 5a
+and 5b; investors with no warm path use 5c; everything gets the 5d check before it goes out.
 
 ### 5a. The ask-to-the-introducer (double opt-in)
 
@@ -264,7 +265,9 @@ A warm intro is still the best path — say so once. Everything in 5c is what to
 investors the founder has no warm path to.
 
 **First, brainstorm channels with the founder.** This is their call; help them think it through
-in three short turns rather than recommending up front.
+in three short turns rather than recommending up front. **Skip the brainstorm when the founder
+has already chosen the channel** ("write a LinkedIn DM to this investor") — go straight to the
+message for that channel.
 
 *Turn 1 — ask, and wait for answers.* Where are these investors visibly active (posting,
 replying, speaking, hosting)? Where is the founder strongest — writing, video, in person? How
@@ -327,6 +330,10 @@ Raising [$X seed]. [Optional — teaser deck: link]. Worth 20 minutes?
 - **Pre-revenue:** replace traction with founder-market fit and demand — interviews run,
   commitments made, design partners signed, speed of progress. The ask can be a specific question
   this investor is unusually well placed to answer
+- **Not raising yet:** the goal is to start a relationship, not to get a pitch meeting. Drop
+  the "Raising [$X]" line and ask for one specific thing instead — their perspective on a
+  question they are unusually well placed to answer, or whether they'd like to receive the
+  founder's regular updates
 - One or two follow-ups, ideally 3–7 days apart and carrying notable progress — a customer, a
   milestone, a retention signal. It is better to wait for something notable than to send a
   generic "bringing this to the top of your inbox"; deck opened + no reply after follow-up = a
@@ -376,7 +383,9 @@ process so everyone is deciding in the same window.
   wave after the pitch is sharp so they don't arrive asynchronously to a stale process.
 - **Treat the first cold wave as an experiment.** Take ~30 cold names in three groups — lived
   the problem, backed similar or complementary companies, broader thesis fit — and give each
-  group a message and a channel from Step 5c. After the wave, review: which group replied, which
+  group a message and a channel from Step 5c. The groups are a tag on the cold rows inside a
+  wave, not a second list: tiers and waves still decide who is contacted when, and the group
+  goes in each row's Notes so replies can be compared. After the wave, review: which group replied, which
   channel produced meetings, which opening line landed, whether replies show they understood the
   company, and whether one objection keeps recurring. Adjust the list, message and channels
   before the next wave. Thirty is too few for statistics; it is enough to spot a pattern and
@@ -390,9 +399,17 @@ process so everyone is deciding in the same window.
 - **Fundraising mode is binary.** The founder is either raising full-time — sprint, 4–12 weeks,
   everything else deprioritized — or not raising at all. Avoid launching in August or
   mid-November through December.
-- **Not raising yet?** Start relationships 6–12 months out ("lines, not dots") — send the
-  investor-update skill's updates to a shortlist of target investors before the raise. The
-  one-week blitz raises you read about are built on years of prior touchpoints.
+- **This sprint is for an active round.** A founder who is going narrow (Step 2) or who has only
+  a few hours a week is not in the sprint yet: run a smaller, slower version — warm paths and
+  the personal-alignment names, a handful of messages a week — while building the proof that
+  makes a full round possible. Don't apply the calendar-packing targets or the benchmarks below
+  to them; a short list is the plan, not a sign of being behind.
+- **Not raising yet?** Start relationships 6–12 months out ("lines, not dots"). The goal of each
+  message is a relationship, not a pitch meeting: ask for perspective on something specific, or
+  offer to add them to regular updates (the `investor-update` skill drafts these). Investors get
+  to watch the founder execute over time. Don't over-invest here — building the business is
+  still the best thing a founder can do for a future raise. The one-week blitz raises you read
+  about are built on years of prior touchpoints.
 
 **Creating FOMO honestly — facts, not adjectives:**
 - **The first term sheet is the lever.** "Once you have one term sheet, everyone is on the
@@ -569,6 +586,9 @@ daily, it is the raise's single source of truth.
 | Time to close | ~12–20 weeks | same; failed raises typically gave up at ~7 weeks |
 | Meetings per term sheet | roughly 10:1 | practitioner benchmark, not a survey |
 | Volume vs. outcome | contacting more investors does **not** correlate with raising more | DocSend |
+
+These figures describe a full, active round. They are not targets for a founder going narrow or
+building relationships ahead of a raise.
 
 Expect ~95% attrition from first contact to check — that's a normal raise, not a failing one.
 Past ~100 qualified contacts with no close, the problem is usually the company or timing, not
