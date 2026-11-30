@@ -4,6 +4,29 @@ Thanks for helping make these skills better for founders. This repo holds founde
 [Claude Code](https://claude.com/claude-code) skills — tools founders run on themselves before
 they pitch. Contributions are welcome under a few ground rules.
 
+## Our philosophy
+
+- **Founder-first.** These are the checks investors run, handed to founders to run first. Every
+  skill should leave the founder better prepared, even if they never talk to FoundersEdge.
+- **Honest, including the hard parts.** Skills say the uncomfortable thing (weak traction, a
+  poor fit, a gap in the dataroom) kindly and plainly. They never invent facts, inflate numbers,
+  or help a founder imply something that isn't true; unverified facts get marked as such.
+- **Transparent about recommendations.** A skill may recommend a paid tool, or link to one with
+  a FoundersEdge discount or referral, when we genuinely believe in it. Say so in the skill's
+  own words ("we recommend this; our link gets you X% off"), and mention a free option where
+  one exists.
+- **FoundersEdge where it fits.** A skill may suggest FoundersEdge when the founder matches what
+  we invest in, and should say we're the fund behind the skill. When they don't match, leave us
+  out. No hard sell.
+- **Some coaching is fine.** Skills do the work (draft the list, the message, the plan), but
+  they may ask the founder questions and leave real decisions to them when the choice is
+  theirs. Keep replies short and paced to the founder.
+- **Depth when the topic needs it.** Simple checks should be short. A deep, multi-step skill can
+  be long; move bulky reference detail into `references/` when it isn't needed on every run.
+- **Built from our playbooks.** Where FoundersEdge has published a playbook (for example,
+  [forwardable emails](https://foundersedge.com/playbooks/superpower-forwardable-emails/)),
+  the skill follows it.
+
 ## What we accept
 
 - **Fixes and sharpening of existing skills** — clearer instructions, corrected checklists,

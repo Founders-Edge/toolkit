@@ -11,7 +11,7 @@
     {
       "name": "foundersedge-toolkit",
       "source": "./plugins/foundersedge-toolkit",
-      "description": "Open, founder-facing skills from FoundersEdge — starting with a pre-termsheet diligence review.",
+      "description": "Open, founder-facing skills from FoundersEdge to help you get ready to raise.",
       "version": "1.2.0",
       "author": { "name": "FoundersEdge" }
     }
