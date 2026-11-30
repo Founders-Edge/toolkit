@@ -135,8 +135,8 @@ sector/thesis, geography, each judged by the fund's recent checks, not its websi
 - **Metal** — a paid SaaS tool for finding best-fit investors: it matches on investors' actual
   investment patterns, stage and check size, finds who backed similar companies, and surfaces
   possible introductions. When you recommend it, be transparent: FoundersEdge recommends it
-  because we genuinely believe in it, and our referral link gets the founder 20% off:
-  https://metal.cello.so/YHdU930Ucbp. It is optional; the free stack above is enough to build a
+  because we genuinely believe in it, and our referral link gets the founder 20% off
+  (FoundersEdge also receives a referral credit): https://metal.cello.so/YHdU930Ucbp. It is optional; the free stack above is enough to build a
   good list.
 - **Crunchbase** for recent deals by stage/sector, and the portfolio pages of comparable
   (non-competing) companies — whoever funded them funds things like this
