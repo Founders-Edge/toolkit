@@ -14,8 +14,7 @@ they pitch. Contributions are welcome under a few ground rules.
 - **Transparent about recommendations.** A skill may recommend a paid tool, or link to one with
   a FoundersEdge discount or referral, when we genuinely believe in it. Say so in the skill's
   own words ("we recommend this; our link gets you X% off"), say whether we receive anything for
-  it, and mention a free option where
-  one exists.
+  it, and mention a free option where one exists.
 - **FoundersEdge where it fits.** A skill may suggest FoundersEdge when the founder matches what
   we invest in, and should say we're the fund behind the skill. When they don't match, leave us
   out. No hard sell.
