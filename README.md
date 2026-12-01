@@ -18,6 +18,7 @@ what's missing, and what an investor will ask about — *before* you're in the r
 | `dataroom-prep` | Builds an investor-ready dataroom — the standard folder structure, what each document must contain, and a gather-list of what's still missing. | When you're getting organized to raise. |
 | `diligence-review` | Walks a standard pre-seed/seed diligence checklist (Capital, Cap Table, Market, Product, Team, Legal) against your dataroom, marks each item ✅ / 🔴 / 🟠, and writes a "Diligence Review" summary. | After building your dataroom — every 🔴 it surfaces is a question an investor will eventually ask. |
 | `investor-update` | Drafts a tight, skimmable investor update (TL;DR, metrics, highlights, lowlights, asks, runway) in your own voice. | Every month once you have investors. |
+| `investor-outreach` | Builds a tiered, stage-matched investor target list with an access path for every name, drafts the intro requests, forwardable emails and cold messages, helps you pick which channels to test where you have no warm path, sequences the outreach, and sets up a pipeline tracker. | When you're building your investor list or about to start outreach. |
 | `landing-page-review` | Puts your landing page in a blind lineup with your top competitors, has a panel of five AI buyer personas built from your ICP score and rank them, then redesigns a local copy until the panel picks yours. A slop check stops the redesign from getting more generic, and nothing gets invented: missing proof becomes a to-do list for you. | Before you spend on traffic, or when your homepage isn't converting. |
 
 ## Get started
@@ -40,6 +41,7 @@ Now just ask in plain English:
 > *"Help me set up a dataroom"*
 > *"Run diligence on my dataroom at ~/Documents/MyCo-dataroom"*
 > *"Draft my monthly investor update"*
+> *"Help me plan cold outreach to investors for my pre-seed round"*
 > *"Review my landing page at https://mycompany.com against our competitors"*
 
 ## What's inside
@@ -58,6 +60,8 @@ toolkit/
             ├── dataroom-prep/
             │   └── SKILL.md
             ├── diligence-review/
+            │   └── SKILL.md
+            ├── investor-outreach/
             │   └── SKILL.md
             ├── investor-update/
             │   └── SKILL.md
